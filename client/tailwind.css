@@ -1,0 +1,197 @@
+@font-face {
+  font-family: "PP Editorial Old";
+  src: url("src/asset/PP Editorial Old.woff2") format("woff2");
+}
+@font-face {
+  font-family: "PP Neue Corp";
+  src: url("src/asset/PP Neue Corp.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  src: url("src/asset/Inter Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("src/asset/Inter Medium Italic.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+}
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .all-\[unset\] {
+    all: unset;
+  }
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+
+    --card: transparent;
+    --card-foreground: 222.2 47.4% 11.2%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 100% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --ring: 215 20.2% 65.1%;
+
+    --radius: 0.5rem;
+  }
+
+  
+}
+
+@keyframes heroFloat {
+  0% {
+    transform: translateY(0) scale(1);
+    animation-timing-function: cubic-bezier(0.4, 0.0, 0.2, 1);
+  }
+  35% {
+    transform: translateY(-18px) scale(1.025);
+    animation-timing-function: cubic-bezier(0.4, 0.0, 0.2, 1);
+  }
+  65% {
+    transform: translateY(-18px) scale(1.025);
+    animation-timing-function: cubic-bezier(0.4, 0.0, 0.2, 1);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Loader Animations */
+@keyframes loaderLogo3D {
+  0% {
+    transform: translateY(0) rotateY(0deg) rotateX(0deg) scale(1);
+    filter: drop-shadow(0 0 20px rgba(255, 122, 0, 0.3));
+  }
+  25% {
+    transform: translateY(-10px) rotateY(5deg) rotateX(2deg) scale(1.05);
+    filter: drop-shadow(0 0 30px rgba(255, 122, 0, 0.5));
+  }
+  50% {
+    transform: translateY(-15px) rotateY(-5deg) rotateX(-2deg) scale(1.08);
+    filter: drop-shadow(0 0 40px rgba(255, 122, 0, 0.6));
+  }
+  75% {
+    transform: translateY(-10px) rotateY(3deg) rotateX(1deg) scale(1.05);
+    filter: drop-shadow(0 0 30px rgba(255, 122, 0, 0.5));
+  }
+  100% {
+    transform: translateY(0) rotateY(0deg) rotateX(0deg) scale(1);
+    filter: drop-shadow(0 0 20px rgba(255, 122, 0, 0.3));
+  }
+}
+
+@keyframes loaderLogoZoomOut {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0);
+    opacity: 0;
+  }
+}
+
+@keyframes loaderRevealMask {
+  0% {
+    clip-path: circle(0% at 50% 50%);
+    opacity: 1;
+  }
+  100% {
+    clip-path: circle(150% at 50% 50%);
+    opacity: 0;
+  }
+}
+
+@layer utilities {
+  .hero-float {
+    animation: heroFloat 6s ease-in-out infinite;
+  }
+
+  /* Loader Styles */
+  .loader-logo-container {
+    perspective: 1000px;
+    transform-style: preserve-3d;
+  }
+
+  .loader-logo-image {
+    width: 300px;
+    max-width: 70vw;
+    height: auto;
+    object-fit: contain;
+    transform-style: preserve-3d;
+  }
+
+  .loader-logo-3d {
+    animation: loaderLogo3D 2s ease-in-out infinite;
+  }
+
+  .loader-logo-zoom-out {
+    animation: loaderLogoZoomOut 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  }
+
+  .loader-reveal-mask {
+    animation: loaderRevealMask 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    /* Hide scrollbars on all browsers when possible */
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* Internet Explorer 10+ */
+  }
+
+  body::-webkit-scrollbar,
+  *::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+    width: 0 !important; /* Forcibly hide the bar */
+    height: 0 !important;
+    background: transparent !important;
+  }
+
+  * {
+    /* Prevent forcing scrollbars on all elements */
+    scrollbar-width: none;    /* Firefox */
+    -ms-overflow-style: none; /* IE 10+ */
+  }
+
+  .text-heading-h2 {
+    @apply text-[32px] font-medium leading-[44px] font-sans;
+  }
+}

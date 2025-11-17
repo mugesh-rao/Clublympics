@@ -1,0 +1,299 @@
+{
+  "designSystem": {
+    "name": "Clublympics Design System",
+    "version": "2.1.0",
+    "description": "Clublympics homepage design system with bold orange accents, black backgrounds, and fitness racing aesthetic - based on NewHome.tsx implementation"
+  },
+  "colorPalette": {
+    "primary": {
+      "orange": "orange-400",
+      "orangeHex": "#fd853b",
+      "black": "#000000",
+      "white": "#FFFFFF"
+    },
+    "background": {
+      "primary": "bg-black",
+      "overlay": "bg-black bg-opacity-50"
+    },
+    "text": {
+      "primary": "text-white",
+      "secondary": "text-gray-300",
+      "tertiary": "text-gray-400",
+      "quaternary": "text-gray-500",
+      "accent": "text-orange-400",
+      "onorange": "text-black"
+    },
+    "borders": {
+      "orange": "border-orange-400",
+      "gray": "border-gray-800",
+      "divider": "border-gray-800"
+    },
+    "grayscale": {
+      "filter": "filter grayscale",
+      "hover": "hover:grayscale-0"
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": "Neue Haas Grotesk Display Pro, Helvetica Neue, Helvetica, Arial, sans-serif",
+      "fallback": "Helvetica Neue, Helvetica, Arial, sans-serif"
+    },
+    "fontWeights": {
+      "medium": "font-medium",
+      "bold": "font-bold",
+      "black": "font-black"
+    },
+    "textSizes": {
+      "hero": {
+        "desktop": "text-4xl md:text-5xl",
+        "mobile": "text-4xl"
+      },
+      "heading1": "text-[38px]",
+      "heading2": "text-[30px]",
+      "heading3": "text-[29px]",
+      "heading4": "text-[24px]",
+      "bodyLarge": "text-base",
+      "bodyMedium": "text-sm",
+      "bodySmall": "text-xs"
+    },
+    "letterSpacing": {
+      "tight": "tracking-tight",
+      "tighter": "tracking-[-0.80px]",
+      "custom": "tracking-[-0.32px]",
+      "customSmall": "tracking-[-0.28px]",
+      "customTiny": "tracking-[-0.24px]"
+    },
+    "lineHeight": {
+      "tight": "leading-tight",
+      "snug": "leading-snug",
+      "relaxed": "leading-relaxed",
+      "custom": "leading-10",
+      "customSmall": "leading-[20.8px]",
+      "customTiny": "leading-[18.2px]"
+    }
+  },
+  "spacing": {
+    "sections": {
+      "hero": "h-screen",
+      "standard": "py-20",
+      "partner": "py-16"
+    },
+    "containers": {
+      "base": "container mx-auto",
+      "padding": "px-6",
+      "heroPadding": "p-8 md:p-12",
+      "maxWidth": "max-w-xs"
+    },
+    "gaps": {
+      "nav": "space-x-8",
+      "buttons": "space-x-3",
+      "social": "space-x-4",
+      "grid": "gap-12",
+      "partnerLogos": "gap-8 md:gap-16",
+      "footerGrid": "gap-12",
+      "footerColumns": "gap-8"
+    },
+    "margins": {
+      "section": "mb-12",
+      "element": "mb-8",
+      "small": "mb-4",
+      "medium": "mb-6",
+      "top": "mt-4",
+      "footerTop": "mt-12"
+    },
+    "padding": {
+      "header": "px-6 py-4",
+      "section": "px-6",
+      "footer": "px-6 py-12",
+      "orangeBox": "p-8 md:p-12",
+      "button": "px-3 py-1",
+      "buttonLarge": "px-6 py-3",
+      "buttonXL": "px-8 py-3",
+      "badge": "px-4 py-2"
+    }
+  },
+  "borderRadius": {
+    "small": "rounded-lg",
+    "medium": "rounded-2xl",
+    "large": "rounded-3xl",
+    "button": "rounded-[20px]",
+    "badge": "rounded-[25px]",
+    "badgeAlt": "rounded-[40px]",
+    "full": "rounded-full"
+  },
+  "layout": {
+    "containers": {
+      "base": "container mx-auto",
+      "fullWidth": "w-full",
+      "minHeight": "min-h-screen",
+      "overflow": "overflow-x-hidden"
+    },
+    "flexPatterns": {
+      "header": "flex justify-between items-center",
+      "centerAll": "flex items-center justify-center",
+      "centerBetween": "flex items-center justify-between",
+      "columnCenter": "flex flex-col items-center",
+      "social": "flex space-x-4"
+    },
+    "gridPatterns": {
+      "twoColumn": "grid md:grid-cols-2",
+      "fourColumn": "grid grid-cols-2 md:grid-cols-4",
+      "footer": "grid md:grid-cols-2"
+    }
+  },
+  "components": {
+    "header": {
+      "base": "bg-black border-b border-orange-400 sticky top-0 z-50",
+      "container": "container mx-auto px-6 py-4",
+      "layout": "flex justify-between items-center",
+      "logo": "text-2xl font-bold tracking-widest text-white",
+      "nav": {
+        "base": "hidden md:flex space-x-8 text-sm font-medium tracking-wide",
+        "link": "hover:text-orange-400 transition-colors"
+      },
+      "buttons": {
+        "base": "hidden lg:flex space-x-3",
+        "button": "px-3 py-1 text-xs border border-orange-400 text-orange-400 hover:bg-orange-400 hover:text-black transition-all duration-300 font-medium tracking-wide"
+      }
+    },
+    "hero": {
+      "section": "relative h-screen",
+      "background": {
+        "container": "absolute inset-0",
+        "image": "w-full h-full object-cover filter grayscale",
+        "overlay": "absolute inset-0 bg-black bg-opacity-50"
+      },
+      "orangeBox": {
+        "base": "absolute right-0 top-1/2 transform -translate-y-1/2 bg-orange-400 p-8 md:p-12",
+        "title": "text-2xl md:text-4xl font-black text-black leading-tight max-w-xs",
+        "subtitle": "text-black mt-4 text-sm font-medium max-w-xs"
+      }
+    },
+    "sportSection": {
+      "base": "py-20 bg-black",
+      "container": "container mx-auto px-6",
+      "grid": "grid md:grid-cols-2 gap-12 items-center",
+      "left": {
+        "label": "inline-block bg-orange-400 px-4 py-2 mb-6",
+        "labelText": "text-black font-bold text-sm tracking-widest",
+        "text": "text-gray-300 text-lg leading-relaxed mb-8",
+        "button": "px-6 py-3 border border-orange-400 text-orange-400 hover:bg-orange-400 hover:text-black transition-all duration-300 font-medium tracking-wide"
+      },
+      "right": {
+        "image": "w-full h-full object-cover filter grayscale"
+      }
+    },
+    "partnerSection": {
+      "base": "py-16 bg-black border-t border-gray-800",
+      "container": "container mx-auto px-6",
+      "title": "text-center mb-12",
+      "heading": "text-xl font-bold text-white mb-4",
+      "logos": {
+        "container": "flex flex-wrap justify-center items-center gap-8 md:gap-16 mb-12",
+        "logo": "text-white font-bold text-xl opacity-80"
+      },
+      "button": {
+        "base": "text-center",
+        "button": "px-8 py-3 bg-orange-400 text-black font-bold hover:bg-orange-300 transition-colors duration-300 tracking-wide"
+      }
+    },
+    "footer": {
+      "base": "bg-black border-t border-orange-400",
+      "container": "container mx-auto px-6 py-12",
+      "grid": "grid md:grid-cols-2 gap-12",
+      "left": {
+        "logo": "text-2xl font-bold tracking-widest text-white mb-6",
+        "description": "text-gray-400 mb-6",
+        "social": {
+          "container": "flex space-x-4",
+          "icon": "w-8 h-8 border border-orange-400 rounded-full flex items-center justify-center",
+          "text": "text-orange-400 text-xs"
+        }
+      },
+      "right": {
+        "grid": "grid grid-cols-2 md:grid-cols-4 gap-8",
+        "column": {
+          "heading": "text-orange-400 font-bold mb-4 text-sm tracking-widest",
+          "list": "space-y-2 text-sm text-gray-400",
+          "link": "hover:text-white transition-colors"
+        }
+      },
+      "legal": {
+        "container": "border-t border-gray-800 mt-12 pt-8",
+        "links": "flex flex-wrap justify-center gap-6 text-sm text-gray-400 mb-6",
+        "link": "hover:text-white transition-colors",
+        "copyright": "text-center text-xs text-gray-500 space-y-1"
+      }
+    }
+  },
+
+  "patterns": {
+    "navigation": {
+      "hoverColor": "hover:text-orange-400 transition-colors"
+    },
+    "buttons": {
+      "orangeOutline": "border border-orange-400 text-orange-400 hover:bg-orange-400 hover:text-black transition-all duration-300",
+      "orangeFilled": "bg-orange-400 text-black hover:bg-orange-300 transition-colors duration-300"
+    },
+    "images": {
+      "grayscale": "filter grayscale",
+      "grayscaleHover": "filter grayscale hover:grayscale-0 transition-all duration-300"
+    },
+    "dividers": {
+      "top": "border-t border-gray-800",
+      "orange": "border-t border-orange-400",
+      "bottom": "border-b border-orange-400"
+    },
+    "transitions": {
+      "colors": "transition-colors",
+      "all": "transition-all duration-300",
+      "colorsDuration": "transition-colors duration-300"
+    }
+  },
+
+
+  "designPrinciples": {
+    "contrast": "High contrast black background with orange-400 accents and white text",
+    "hierarchy": "Bold typography with clear size hierarchy, orange highlights for emphasis",
+    "modernism": "Clean, minimal design with strategic orange accent usage",
+    "emphasis": "orange boxes and borders for key CTAs and important information",
+    "consistency": "Consistent spacing (px-6), orange-400 accent color throughout",
+    "accessibility": "Proper contrast ratios (orange on black, black on orange)",
+    "typography": "System fonts with tracking-widest for logos, tracking-wide for nav",
+    "interactions": "Smooth transitions, hover color changes, grayscale image filters"
+  },
+  "usage": {
+    "colors": {
+      "primary": "Use orange-400 (Tailwind) for primary actions, borders, and highlights",
+      "background": "Use bg-black for main background",
+      "text": "Use text-white for primary text, text-gray-300/400/500 for secondary text",
+      "accent": "Use text-orange-400 for accent text and hover states"
+    },
+    "typography": {
+      "logo": "text-2xl font-bold tracking-widest",
+      "hero": "text-2xl md:text-4xl font-black",
+      "headings": "font-bold",
+      "body": "font-medium",
+      "nav": "text-sm font-medium tracking-wide"
+    },
+    "sections": {
+      "hero": "Full-screen with grayscale background image, right-aligned orange box",
+      "sportSection": "Split layout: orange label + text on left, grayscale image on right",
+      "partners": "Centered logos with opacity styling",
+      "footer": "Multi-column with orange border-top, organized link sections"
+    },
+    "interactions": {
+      "nav": "Simple color change to orange-400 on hover",
+      "buttons": "orange outline fills on hover, or orange background darkens",
+      "images": "Grayscale filter applied",
+      "links": "Color change to white on hover"
+    },
+    "containerPattern": {
+      "standard": "container mx-auto px-6",
+      "header": "container mx-auto px-6 py-4",
+      "footer": "container mx-auto px-6 py-12"
+    }
+  }
+ 
+
+}

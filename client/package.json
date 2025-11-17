@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "source": "./index.html",
+  "type": "module",
+  "name": "clublympics",
+  "description": "Clublympics is a platform for organizing and managing club sports events.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build & firebase deploy"
+  },
+  "dependencies": {
+    "@radix-ui/react-navigation-menu": "^1.2.1",
+    "@radix-ui/react-separator": "^1.1.0",
+    "@radix-ui/react-slot": "^1.1.0",
+    "@types/qrcode": "^1.5.6",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "2.1.1",
+    "embla-carousel-react": "^8.3.0",
+    "firebase": "^10.14.1",
+    "lucide-react": "^0.453.0",
+    "qrcode": "^1.5.4",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.1",
+    "socket.io-client": "^4.8.1",
+    "swiper": "^11.2.10",
+    "tailwind-merge": "2.5.4"
+  },
+  "devDependencies": {
+    "@types/react": "18.2.0",
+    "@types/react-dom": "18.2.0",
+    "@vitejs/plugin-react": "4.3.4",
+    "esbuild": "0.24.0",
+    "globals": "15.12.0",
+    "tailwindcss": "3.4.16",
+    "vite": "6.0.4",
+    "vite-imagetools": "^9.0.0",
+    "vite-plugin-imagemin": "^0.6.1"
+  },
+  "alias": {
+    "@/*": "./src/components/ui/$1"
+  }
+}
